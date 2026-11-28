@@ -1,7 +1,5 @@
 # Claude Account Monitor 2.6.0 — Novidades / What's New
 
-# Claude Account Monitor 2.6.0 — Novidades / What's New
-
 ## Português (Brasil) — pt-BR
 
 ### O que há de novo
