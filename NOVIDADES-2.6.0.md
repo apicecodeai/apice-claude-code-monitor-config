@@ -16,7 +16,7 @@
 **A fresh look and more convenience!**
 
 - **New look:** the window has a cleaner design, in the Windows 11 style, and follows the light or dark theme of Windows.
-- **Settings from the gear button:** the gear button on the main window opens the settings window, with language, when closing the window, "Always on top" and automatic refresh. Changes apply right away.
+- **Settings from the gear button:** the gear button on the main window opens the settings window, with the language, what happens when closing the window, "Always on top" and automatic refresh. Changes apply right away.
 - **Easier tray menu:** when you check "Minimize to tray when closing", the menu closes. The check mark appears when you open the menu again.
 - Your monitoring features, all six languages, and Windows system tray access remain available.
 
@@ -37,7 +37,7 @@
 
 - **Nouvel aspect :** la fenêtre a un design plus épuré, dans le style de Windows 11, et suit le thème clair ou sombre de Windows.
 - **Paramètres depuis l'engrenage :** le bouton en forme d'engrenage de la fenêtre principale ouvre la fenêtre des paramètres, avec la langue, le comportement à la fermeture de la fenêtre, « Toujours visible » et l'actualisation automatique. Les modifications s'appliquent immédiatement.
-- **Menu de la zone de notification plus pratique :** en cochant « Réduire dans la zone de notification à la fermeture », le menu se ferme. La coche apparaît lorsque vous rouvrez le menu.
+- **Menu de la zone de notification plus pratique :** lorsque vous cochez « Réduire dans la zone de notification à la fermeture », le menu se ferme. La coche apparaît lorsque vous rouvrez le menu.
 - Les fonctionnalités de suivi, les six langues et l'accès depuis la zone de notification Windows restent disponibles.
 
 ## 日本語 — ja-JP
